@@ -10,6 +10,47 @@
     "description": "Щоденник калорій із розпізнаванням страв за фото, плануванням харчування та списком покупок.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
+    "shortcuts": [
+        {
+            "name": "Додати їжу",
+            "short_name": "Додати їжу",
+            "description": "Відкрити швидкий запис прийому їжі",
+            "url": "./?action=food",
+            "icons": [
+                {
+                    "src": "icons/Icon-192.png",
+                    "sizes": "192x192",
+                    "type": "image/png"
+                }
+            ]
+        },
+        {
+            "name": "Напій",
+            "short_name": "Напій",
+            "description": "Швидко записати напій",
+            "url": "./?action=drink",
+            "icons": [
+                {
+                    "src": "icons/Icon-192.png",
+                    "sizes": "192x192",
+                    "type": "image/png"
+                }
+            ]
+        },
+        {
+            "name": "Щоденник",
+            "short_name": "Щоденник",
+            "description": "Відкрити щоденник харчування",
+            "url": "./?action=diary",
+            "icons": [
+                {
+                    "src": "icons/Icon-192.png",
+                    "sizes": "192x192",
+                    "type": "image/png"
+                }
+            ]
+        }
+    ],
     "icons": [
         {
             "src": "icons/Icon-192.png",

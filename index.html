@@ -16,6 +16,18 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <style>
+    html, body { overscroll-behavior: none; }
+    #startup {
+      position: fixed; inset: 0; display: grid; place-content: center;
+      text-align: center; font: 1rem system-ui; color: #215c29;
+      padding: max(20px, env(safe-area-inset-top)) 20px max(20px, env(safe-area-inset-bottom));
+    }
+    #startup img { margin: auto; border-radius: 20%; }
+    @media (prefers-color-scheme: dark) {
+      #startup { background: #101510; color: #b7e8ba; }
+    }
+  </style>
   <meta name="apple-mobile-web-app-title" content="Calorie App">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 
@@ -26,6 +38,11 @@
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
+  <div id="startup" role="status">
+    <img src="icons/apple-touch-icon.png" width="76" height="76" alt="">
+    <p>Відкриваємо щоденник…</p>
+  </div>
+  <script src="pwa.js"></script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
