@@ -1,4 +1,4 @@
-window.calorieVersion = "1.2.9";
+window.calorieVersion = "1.2.10";
 (() => {
   window.calorieSpeechAvailable = Boolean(window.SpeechRecognition || window.webkitSpeechRecognition);
   let action = null;
